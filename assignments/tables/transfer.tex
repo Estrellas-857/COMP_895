@@ -1,0 +1,17 @@
+\begin{table}[!tb]
+\centering
+\caption{Calibration transfer on 53 annotated Normal--Night validation pairs, pooled separately over each domain's valid pixels. NLL is in nats per valid pixel; ECE is in percent. The matched training fits use 101 pairs; Global is the different, larger original fit.}
+\label{tab:transfer}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Configuration & $T$ & \shortstack[r]{Normal\\NLL} & \shortstack[r]{Normal\\ECE} & \shortstack[r]{Night\\NLL} & \shortstack[r]{Night\\ECE} \\
+\midrule
+Raw & 1.000000 & 0.445209 & 4.8666 & 2.254677 & 28.4895 \\
+Global & 2.124187 & 0.334707 & 2.4160 & 1.346524 & 14.5885 \\
+NormalPair & 2.005173 & 0.332768 & 1.9065 & 1.380488 & 16.1212 \\
+NightPair & 2.807826 & 0.379601 & 8.5335 & 1.258515 & 6.3518 \\
+Mix & 2.496183 & 0.352671 & 5.3907 & 1.280322 & 9.8859 \\
+\bottomrule
+\end{tabular*}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[!tb]
+\centering
+\caption{Probability metrics on the full adverse validation population, including all 106 Night images. Global $T=2.124187$ is fitted on training data. NLL is in nats per valid pixel; ECE uses 15 confidence bins. All valid pixels contribute to the pooled statistics.}
+\label{tab:global-calibration}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Condition & Raw NLL & Global NLL & \shortstack[r]{Raw ECE\\(\%)} & \shortstack[r]{Global ECE\\(\%)} \\
+\midrule
+Fog & 0.320630 & 0.290366 & 3.4912 & 5.0656 \\
+Rain & 0.386998 & 0.353373 & 4.1613 & 5.4307 \\
+Snow & 0.578771 & 0.453876 & 6.2834 & 4.4195 \\
+Night & 2.243088 & 1.341115 & 28.3537 & 14.4326 \\
+\bottomrule
+\end{tabular*}
+\end{table}

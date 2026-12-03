@@ -10,6 +10,8 @@ The final pipeline uses
 uncertainty, and accepted/rejected pixel masks. An accepted pixel is not a
 guarantee of correctness.
 
+To reproduce the final report, follow the [assignment guide](assignments/README.md). It includes the environment lock, data manifests, figure scripts, table checks and GPU replay commands.
+
 ## Project structure
 
 Python scripts are organized into five stage packages. Tests and small run
@@ -17,6 +19,7 @@ drivers live alongside the stage they exercise.
 
 ```text
 COMP_895/
+├── assignments/         # Final report reproduction guide, tests, tables and scripts
 ├── stage1/              # Baseline segmentation and paired comparisons
 ├── stage2/              # Uncertainty and failure detection
 ├── stage3/              # Temperature calibration
@@ -35,9 +38,7 @@ the ACDC dataset lives separately under `~/Documents/ACDC` by default.
 
 ## Setup
 
-The existing experiment environment uses Python 3.12.3. Direct dependency
-versions are recorded in `requirements.txt`; this is not a complete environment
-lockfile. A fresh installation on another machine has not been verified.
+The experiment uses Python 3.12.3. `requirements.txt` records its direct dependencies. The [assignment guide](assignments/README.md) includes the full Linux CUDA 12.8 environment lock and verified installation commands.
 
 ```bash
 python3 -m venv .venv
@@ -182,8 +183,7 @@ aborted and corrected validation caches. Saved indices and hash records are
 retained as provenance; their presence does not mean those caches are included.
 The published plots and CSV summaries can be read without downloading them.
 
-Historical reports and manifests retain their original bytes and machine
-paths. Full experiment replay or the completed-run verification described in
+For a fresh checkout, use the [portable paired replay](assignments/README.md#fit-and-evaluate). It regenerates the missing caches and verifies the scientific outputs. Historical reports and manifests retain their original bytes and machine paths. The historical completed-run verification described in
 [`USAGE.txt`](experiments/paired_calibration_v1/USAGE.txt) requires the original
 environment, paths, and excluded inputs/caches. The preservation snapshot also
 binds the pre-publication `README.md` and `.gitignore`, available at commit

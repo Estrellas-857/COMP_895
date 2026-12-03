@@ -1,0 +1,15 @@
+\begin{table*}[!t]
+\centering
+\caption{Full adverse validation: Fog/Rain/Snow contain 100 images each; Night contains 106. Segmentation uses pooled confusion counts and union-supported mIoU. Raw error detection uses 1,000-bin histograms; AP is average-precision-style AUPRC and prevalence is the incorrect-pixel fraction.}
+\label{tab:baseline}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Condition & \shortstack{mIoU\\(\%)} & \shortstack{Accuracy\\(\%)} & \shortstack{MSP\\AUROC} & \shortstack{Entropy\\AUROC} & \shortstack{MSP\\AP} & \shortstack{Entropy\\AP} & \shortstack{Error\\prevalence} \\
+\midrule
+Fog & 63.793 & 91.938 & 0.87580 & 0.88169 & 0.42307 & 0.42407 & 0.08062 \\
+Rain & 49.640 & 89.891 & 0.89621 & 0.89913 & 0.48666 & 0.48295 & 0.10109 \\
+Snow & 48.568 & 87.390 & 0.83108 & 0.83269 & 0.45667 & 0.46069 & 0.12610 \\
+Night & 22.378 & 60.262 & 0.77324 & 0.78048 & 0.63998 & 0.64759 & 0.39738 \\
+\bottomrule
+\end{tabular*}
+\end{table*}

@@ -1,0 +1,20 @@
+\begin{table}[!htbp]
+\centering
+\caption{Full-validation raw/global error ranking. Values are unitless 1,000-bin approximations. AP is average-precision-style AUPRC. Historical raw correctness conventions are retained, including the documented one-pixel Rain/Snow discrepancies.}
+\label{tab:global-ranking}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Condition & Score & \shortstack[r]{Raw\\AUROC} & \shortstack[r]{Global\\AUROC} & \shortstack[r]{Raw\\AP} & \shortstack[r]{Global\\AP} \\
+\midrule
+Fog & MSP & 0.875799 & 0.884448 & 0.423072 & 0.422731 \\
+Fog & Entropy & 0.881689 & 0.871150 & 0.424066 & 0.361784 \\
+Rain & MSP & 0.896207 & 0.897872 & 0.486655 & 0.478137 \\
+Rain & Entropy & 0.899126 & 0.882302 & 0.482952 & 0.412441 \\
+Snow & MSP & 0.831080 & 0.829080 & 0.456667 & 0.459538 \\
+Snow & Entropy & 0.832694 & 0.810327 & 0.460688 & 0.408960 \\
+Night & MSP & 0.773237 & 0.784787 & 0.639977 & 0.651872 \\
+Night & Entropy & 0.780479 & 0.778993 & 0.647589 & 0.638626 \\
+\bottomrule
+\end{tabular*}
+\end{table}

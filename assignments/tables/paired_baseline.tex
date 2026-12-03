@@ -1,0 +1,16 @@
+\begin{table}[!htbp]
+\centering
+\caption{Annotated scene-corresponding baseline pairs, with each image evaluated against its own GT. mIoU uses classes with nonzero union. All metric columns are percentages.}
+\label{tab:paired-baseline}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Condition & Pairs & \shortstack[r]{Normal\\mIoU} & \shortstack[r]{Adverse\\mIoU} & \shortstack[r]{Normal\\acc.} & \shortstack[r]{Adverse\\acc.} \\
+\midrule
+Fog & 50 & 57.603 & 56.744 & 93.449 & 91.750 \\
+Rain & 50 & 54.280 & 50.751 & 92.400 & 90.254 \\
+Snow & 50 & 53.905 & 48.258 & 91.696 & 87.045 \\
+Night & 53 & 50.368 & 22.372 & 90.677 & 60.229 \\
+\bottomrule
+\end{tabular*}
+\end{table}

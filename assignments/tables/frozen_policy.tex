@@ -1,0 +1,17 @@
+\begin{table}[!tb]
+\centering
+\caption{Exact full-resolution validation of the frozen global policy on 406 adverse images. All columns are percentages. Baseline risk uses every semantic-valid pixel; accepted risk uses accepted valid pixels only. All-pixel coverage includes semantic-ignore locations.}
+\label{tab:frozen-policy}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Condition & \shortstack[r]{Baseline\\risk} & \shortstack{Valid\\coverage} & \shortstack{All-pixel\\coverage} & \shortstack[r]{Accepted\\risk} \\
+\midrule
+Fog & 8.0616 & 88.9543 & 86.6154 & 3.9506 \\
+Rain & 10.1094 & 84.3423 & 82.0979 & 3.9829 \\
+Snow & 12.6100 & 84.1756 & 82.6346 & 6.5387 \\
+Night & 39.7376 & 68.6715 & 67.1653 & 28.1191 \\
+Pooled & 17.8054 & 81.4332 & 79.4441 & 9.8387 \\
+\bottomrule
+\end{tabular*}
+\end{table}

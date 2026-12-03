@@ -1,0 +1,14 @@
+\begin{table}[!tb]
+\centering
+\caption{Historical RTX 3060 benchmark with batch size one: 20 RGB images and three repeats per image (60 measurements per path). Latency covers predecoded RGB preprocessing through CPU-resident outputs; disk I/O and model loading are excluded. Peak PyTorch allocation includes the resident model and is the maximum over the measured runs.}
+\label{tab:runtime}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Path & \shortstack[r]{Mean latency\\(ms)} & \shortstack[r]{Median\\(ms)} & \shortstack[r]{Peak allocation\\(MiB)} \\
+\midrule
+Baseline & 36.619 & 37.338 & 325.093 \\
+Reliability & 86.747 & 85.937 & 806.808 \\
+\bottomrule
+\end{tabular*}
+\end{table}

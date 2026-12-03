@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+\centering
+\caption{Probability metrics within each paired validation sequence: GOPR0351 has 28 images per domain and GOPR0356 has 25. NLL is in nats per valid pixel; ECE is in percent. These are full-valid-pixel pooled metrics within each group.}
+\label{tab:sequence-calibration}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllrr@{}}
+\toprule
+Sequence & Domain & Configuration & NLL & ECE (\%) \\
+\midrule
+GOPR0351 & Night & Raw & 2.279210 & 27.7328 \\
+GOPR0351 & Night & Global & 1.353675 & 14.0133 \\
+GOPR0351 & Night & NormalPair & 1.388764 & 15.5413 \\
+GOPR0351 & Night & NightPair & 1.260288 & 5.7403 \\
+GOPR0351 & Night & Mix & 1.284347 & 9.3079 \\
+\addlinespace[2pt]
+GOPR0351 & Normal & Raw & 0.432992 & 4.5234 \\
+GOPR0351 & Normal & Global & 0.337492 & 2.9299 \\
+GOPR0351 & Normal & NormalPair & 0.334333 & 2.0611 \\
+GOPR0351 & Normal & NightPair & 0.388645 & 9.5909 \\
+GOPR0351 & Normal & Mix & 0.359016 & 6.3381 \\
+\addlinespace[2pt]
+GOPR0356 & Night & Raw & 2.226637 & 29.3543 \\
+GOPR0356 & Night & Global & 1.338350 & 15.2475 \\
+GOPR0356 & Night & NormalPair & 1.371029 & 16.8062 \\
+GOPR0356 & Night & NightPair & 1.256489 & 7.1968 \\
+GOPR0356 & Night & Mix & 1.275722 & 10.5748 \\
+\addlinespace[2pt]
+GOPR0356 & Normal & Raw & 0.458838 & 5.2495 \\
+GOPR0356 & Normal & Global & 0.331601 & 2.1274 \\
+GOPR0356 & Normal & NormalPair & 0.331023 & 1.7341 \\
+GOPR0356 & Normal & NightPair & 0.369513 & 7.3539 \\
+GOPR0356 & Normal & Mix & 0.345592 & 4.3338 \\
+\bottomrule
+\end{tabular*}
+\end{table}

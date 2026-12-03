@@ -1,0 +1,17 @@
+\begin{table*}[!t]
+\centering
+\caption{Experimental populations. Training denotes scalar fitting or threshold selection; the segmentation model is never retrained. The 53 paired Night images are a subset of full Night validation.}
+\label{tab:populations}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Population & Size & Role and composition \\
+\midrule
+Global fitting & 802 adverse images & Fog/Rain/Snow/Night: 200/199/200/203; fit one temperature. \\
+Threshold selection & 798 adverse images & 200/201/200/197; select the all-pixel coverage quantile. \\
+Full validation & 406 adverse images & 100/100/100/106; evaluate the frozen model and global policy. \\
+Paired baseline & 203 scene pairs & 50/50/50/53; each Normal/Adverse view uses its own GT. \\
+Matched transfer fitting & 101 Normal--Night pairs & 101 images per single-domain fit; 202 for Mix. \\
+Matched transfer validation & 53 Normal--Night pairs & 53 images per domain; 28/25 pairs in the two sequence IDs. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
